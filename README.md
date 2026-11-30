@@ -1,53 +1,73 @@
-### Hi There 👋                        ![](https://visitor-badge.glitch.me/badge?page_id=manozjinagal)
-- 🌱 I’m currently Pursuing MCA 
-### Let's Play Chess [<img align="left" alt="Manoz's LeetCode" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/lichess.svg" />][lichess]
+<h1 align="center">Hey, I'm Manoj 👋</h1>
 
-### 📫 How to reach me:
-[<img align="left" alt="codeSTACKr.com" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-[<img align="left" alt="codeSTACKr | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="codeSTACKr | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="codeSTACKr | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-[<img align="left" alt="codeSTACKr | GMail " width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />][Mail]
-[<img align="left" alt="Manoz's LeetCode" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v5/icons/leetcode.svg" />][leetcode]
--
-
-
-### Git Stats
-
- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=manozjinagal&show_icons=true&theme=radical)
- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=manozjinagal&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-
-
-<br />
-
-<h1 align = 'Center'>Watch a 🐍 eating my contribution graph</h1>
 <p align="center">
-  <img src="https://github.com/manozjinagal/manozjinagal/blob/output/github-contribution-grid-snake.svg" alt="snake"></center>
+  <b>Developer · Problem solver · Chess enthusiast ♟️</b>
 </p>
 
-<br />
-<!--
-**manozjinagal/manozjinagal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://manozjinagal.github.io"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://linkedin.com/in/manozjinagal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/manozjinagal"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/manozjinagal"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:manozjinagal@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=manozjinagal&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
 
-[website]: https://manozjinagal.github.io
-[twitter]: https://twitter.com/manozjinagal
-[instagram]: https://instagram.com/manozjinagal
-[linkedin]: https://linkedin.com/in/manozjinagal
-[whatsapp]:http://wa.me/918561908667?text=Hey+there+👋 
-[Mail]: https://mail.google.com/mail/?view=cm&fs=1&to=manozjinagal@gmail.com
-[facebook]:https://www.facebook.com/manozjinagal
-[leetcode]: https://www.leetcode.com/manozjinagal
-[codechef]: https://www.codechef.com/users/manozjinagal
-[lichess]: https://lichess.org/@/manozJinagal
+### 🧑‍💻 About me
+
+- 🎓 Background in Computer Applications (MCA)
+- 🔭 Currently working on: _something cool — update me!_
+- 🌱 Currently learning: _add what you're exploring_
+- 🧩 Sharpening problem-solving on [LeetCode](https://leetcode.com/manozjinagal) and [CodeChef](https://www.codechef.com/users/manozjinagal)
+- ♟️ Up for a game? Challenge me on [Lichess](https://lichess.org/@/manozJinagal)
+- 💬 Ask me about: programming, DSA, or chess openings
+
+---
+
+### 🛠️ Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,mysql,git,github,vscode,linux" alt="Tech stack" />
+</p>
+
+<!-- Edit the list after ?i= to match your stack. All icons: https://skillicons.dev -->
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=manozjinagal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manozjinagal&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=manozjinagal&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+### 🧠 LeetCode
+
+<p align="center">
+  <a href="https://leetcode.com/manozjinagal">
+    <img src="https://leetcard.jacoblin.cool/manozjinagal?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" />
+  </a>
+</p>
+
+---
+
+### 🐍 Watch a snake eat my contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/manozjinagal/manozjinagal/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph" />
+</p>
+
+---
+
+<p align="center">
+  <i>Thanks for stopping by — feel free to reach out or star something you like ⭐</i>
+</p>
