@@ -68,6 +68,20 @@
 
 ---
 
+### 🏙️ My contributions in 3D
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/manozjinagal/manozjinagal/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=manozjinagal&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A9B1D6&center=true&vCenter=true&width=500&lines=MCA+grad+%E2%80%A2+Developer;Solving+DSA+on+LeetCode+%26+CodeChef;Ask+me+about+chess+openings+%E2%99%9F%EF%B8%8F" alt="Typing SVG" />
+</p>
+
 <p align="center">
   <i>Thanks for stopping by — feel free to reach out or star something you like ⭐</i>
 </p>
