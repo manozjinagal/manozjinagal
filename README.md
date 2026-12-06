@@ -68,7 +68,7 @@
 
 ---
 
-### 🏙️ My contributions in 3D
+### 🏙️ My 2021 contributions in 3D
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/manozjinagal/manozjinagal/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
