@@ -1,6 +1,10 @@
 <h1 align="center">Hey, I'm Manoj 👋</h1>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A9B1D6&center=true&vCenter=true&width=500&lines=MCA+grad+%E2%80%A2+Developer;Solving+DSA+on+LeetCode+%26+CodeChef;Ask+me+about+chess+openings+%E2%99%9F%EF%B8%8F" alt="Typing SVG" />
+</p>
+
+<p align="center">
   <b>Developer · Problem solver · Chess enthusiast ♟️</b>
 </p>
 
@@ -50,6 +54,10 @@
   <img src="https://streak-stats.demolab.com?user=manozjinagal&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=manozjinagal&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+</p>
+
 ### 🧠 LeetCode
 
 <p align="center">
@@ -60,27 +68,33 @@
 
 ---
 
-### 🐍 Watch a snake eat my contributions
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/manozjinagal/manozjinagal/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph" />
-</p>
-
----
-
 ### 🏙️ My contributions in 3D
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/manozjinagal/manozjinagal/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=manozjinagal&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
-</p>
+### 👾 Pac-Man eating my contributions
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A9B1D6&center=true&vCenter=true&width=500&lines=MCA+grad+%E2%80%A2+Developer;Solving+DSA+on+LeetCode+%26+CodeChef;Ask+me+about+chess+openings+%E2%99%9F%EF%B8%8F" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manozjinagal/manozjinagal/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manozjinagal/manozjinagal/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/manozjinagal/manozjinagal/output/pacman-contribution-graph.svg">
+  </picture>
 </p>
+
+---
+
+### ♟️ Fancy a game?
+
+<p align="center">
+  <a href="https://lichess.org/@/manozJinagal">
+    <img src="https://img.shields.io/badge/Challenge_me_on-Lichess-000000?style=for-the-badge&logo=lichess&logoColor=white" alt="Challenge me on Lichess" />
+  </a>
+</p>
+
+---
 
 <p align="center">
   <i>Thanks for stopping by — feel free to reach out or star something you like ⭐</i>
